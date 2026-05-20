@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "titulo": "Mapeo Técnico MDH",
+    "descripcion": "Relevamiento y mapeo de 33 equipos informáticos sin ubicación confirmada para el Ministerio de Desarrollo Humano.",
+    "imagen": "https://via.placeholder.com/300x150",
+    "tecnologias": ["Hardware", "Auditoría", "Redes"]
+  },
+  {
+    "id": 2,
+    "titulo": "Workstation / PC Gamer",
+    "descripcion": "Ensamblaje y configuración de equipo de alto rendimiento (Ryzen 7 5700G, RTX 5060, 32GB RAM). Optimización de BIOS y drivers.",
+    "imagen": "https://via.placeholder.com/300x150",
+    "tecnologias": ["Hardware", "Windows", "Componentes"]
+  }
+]
