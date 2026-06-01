@@ -23,7 +23,7 @@ const AboutPage = () => {
       id: 1,
       titulo: "Tecnicatura Superior - Analista de Sistemas",
       institucion: "Institución Cervantes",
-      periodo: "Egresado Diciembre 2025"
+      periodo: "Egresado Diciembre 2026"
     }
   ];
 

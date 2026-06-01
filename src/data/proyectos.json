@@ -1,16 +1,30 @@
 [
   {
     "id": 1,
-    "titulo": "Mapeo Técnico MDH",
-    "descripcion": "Relevamiento y mapeo de 33 equipos informáticos sin ubicación confirmada para el Ministerio de Desarrollo Humano.",
-    "imagen": "https://via.placeholder.com/300x150",
-    "tecnologias": ["Hardware", "Auditoría", "Redes"]
+    "titulo": "Migración a Arquitectura Cloud",
+    "descripcion": "Diseño e implementación de infraestructura escalable en la nube utilizando contenedores y orquestación para garantizar alta disponibilidad.",
+    "imagen": "https://via.placeholder.com/300x150/2c3e50/ffffff?text=Cloud+Architecture",
+    "tecnologias": ["Docker", "Kubernetes", "AWS"]
   },
   {
     "id": 2,
-    "titulo": "Workstation / PC Gamer",
-    "descripcion": "Ensamblaje y configuración de equipo de alto rendimiento (Ryzen 7 5700G, RTX 5060, 32GB RAM). Optimización de BIOS y drivers.",
-    "imagen": "https://via.placeholder.com/300x150",
-    "tecnologias": ["Hardware", "Windows", "Componentes"]
+    "titulo": "Auditoría de Seguridad de Red",
+    "descripcion": "Análisis de vulnerabilidades, ejecución de pruebas de penetración y fortificación de servidores de producción.",
+    "imagen": "https://via.placeholder.com/300x150/8e44ad/ffffff?text=Ciberseguridad",
+    "tecnologias": ["Python", "Kali Linux", "Bash"]
+  },
+  {
+    "id": 3,
+    "titulo": "Motor de Recomendación con IA",
+    "descripcion": "Desarrollo de un modelo de machine learning capaz de predecir y sugerir acciones basadas en el análisis de grandes volúmenes de datos.",
+    "imagen": "https://via.placeholder.com/300x150/27ae60/ffffff?text=Machine+Learning",
+    "tecnologias": ["TensorFlow", "Pandas", "Scikit-Learn"]
+  },
+  {
+    "id": 4,
+    "titulo": "Sistema de Monitoreo IoT",
+    "descripcion": "Creación de una red de sensores remotos para recolectar métricas de hardware en tiempo real, visualizadas mediante un panel centralizado.",
+    "imagen": "https://via.placeholder.com/300x150/d35400/ffffff?text=IoT+Dashboard",
+    "tecnologias": ["Node.js", "MQTT", "Grafana"]
   }
 ]

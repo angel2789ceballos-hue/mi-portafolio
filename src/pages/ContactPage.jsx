@@ -48,7 +48,6 @@ const ContactPage = () => {
     });
   };
 
-
   const handleBlur = (e) => {
     const error = validarCampo(e.target.name, e.target.value);
     setErrores({ ...errores, [e.target.name]: error });
@@ -56,7 +55,6 @@ const ContactPage = () => {
 
   const handleSubmit = (e) => {
     e.preventDefault(); 
-
 
     const errorNombre = validarCampo('nombre', formulario.nombre);
     const errorEmail = validarCampo('email', formulario.email);
@@ -67,7 +65,6 @@ const ContactPage = () => {
       return; 
     }
 
-  
     setEnviado(true);
     dispatch({ type: 'RESET' }); 
     setErrores({}); 
@@ -79,7 +76,12 @@ const ContactPage = () => {
 
   return (
     <div className="container mt-4 animate__animated animate__fadeIn" style={{ maxWidth: '600px' }}>
-      <h2 className="mb-4 fw-bold border-bottom pb-2">Contacto</h2>
+      <h2 className="mb-2 fw-bold border-bottom pb-2">Contacto</h2>
+      
+      {/* Texto introductorio agregado */}
+      <p className="text-muted mb-4">
+        ¿Buscás sumar un Analista de Sistemas a tu equipo o tenés alguna consulta? Dejame un mensaje y me pongo en contacto.
+      </p>
       
       {enviado && (
         <div className="alert alert-success" role="alert">
@@ -97,6 +99,7 @@ const ContactPage = () => {
             className={`form-control ${errores.nombre ? 'is-invalid' : formulario.nombre ? 'is-valid' : ''}`}
             id="nombre"
             name="nombre"
+            placeholder="Ej: Juan Pérez"
             value={formulario.nombre}
             onChange={handleChange}
             onBlur={handleBlur}
@@ -112,6 +115,7 @@ const ContactPage = () => {
             className={`form-control ${errores.email ? 'is-invalid' : formulario.email ? 'is-valid' : ''}`}
             id="email"
             name="email"
+            placeholder="ejemplo@correo.com"
             value={formulario.email}
             onChange={handleChange}
             onBlur={handleBlur}
@@ -127,6 +131,7 @@ const ContactPage = () => {
             id="mensaje"
             name="mensaje"
             rows="4"
+            placeholder="Escribe tu mensaje aquí..."
             value={formulario.mensaje}
             onChange={handleChange}
             onBlur={handleBlur}
